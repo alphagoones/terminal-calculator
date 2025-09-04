@@ -1,6 +1,6 @@
 # Terminal Calculator
 
-Une calculatrice moderne en mode terminal utilisant les boîtes de dialogue natives du système.
+Une calculatrice moderne en mode terminal.
 
 ![Screenshot](screenshot.png)
 
@@ -170,7 +170,6 @@ Ce projet est sous licence MIT. Voir le fichier [LICENSE](LICENSE) pour plus de 
 
 ## 🙏 Remerciements
 
-- Merci à l'équipe **dialog** pour cet excellent outil
 - Inspiré par les interfaces système classiques Unix/Linux
 - Conçu pour les administrateurs système et développeurs
 
