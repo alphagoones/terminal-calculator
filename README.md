@@ -26,7 +26,7 @@ Une calculatrice moderne en mode terminal.
 
 ```bash
 # Cloner le repository
-git clone https://github.com/votre-username/terminal-calculator.git
+git clone https://github.com/alphagoones/terminal-calculator.git
 cd terminal-calculator
 
 # Rendre le script exécutable
